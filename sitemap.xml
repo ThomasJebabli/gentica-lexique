@@ -1,12 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-<url><loc>https://lexique.gentica.fr/</loc><lastmod>2026-12-22</lastmod></url>
+<url><loc>https://lexique.gentica.fr/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://lexique.gentica.fr/agent-ia/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-agent-ia-1-960.webp</image:loc></image:image></url>
 <url><loc>https://lexique.gentica.fr/api/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-api-1-960.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/automatisation/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-automatisation-1-960.webp</image:loc></image:image></url>
 <url><loc>https://lexique.gentica.fr/crm/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-crm-1-960.webp</image:loc></image:image></url>
 <url><loc>https://lexique.gentica.fr/hallucination/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-hallucination-1-960.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/integration/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-integration-1-960.webp</image:loc></image:image></url>
 <url><loc>https://lexique.gentica.fr/llm/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-llm-1-960.webp</image:loc></image:image></url>
 <url><loc>https://lexique.gentica.fr/mcp/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-mcp-1-960.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/n8n/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-n8n-1-960.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/no-code/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-no-code-1-960.webp</image:loc></image:image></url>
 <url><loc>https://lexique.gentica.fr/ocr/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-ocr-1-960.webp</image:loc></image:image></url>
 <url><loc>https://lexique.gentica.fr/plateforme-agreee/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-plateforme-agreee-1-960.webp</image:loc></image:image></url>
 <url><loc>https://lexique.gentica.fr/prompt/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-prompt-1-960.webp</image:loc></image:image></url>
