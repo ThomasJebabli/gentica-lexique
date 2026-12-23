@@ -1,22 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url><loc>https://lexique.gentica.fr/</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://lexique.gentica.fr/agent-ia/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-agent-ia-1-960.webp</image:loc></image:image></url>
-<url><loc>https://lexique.gentica.fr/api/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-api-1-960.webp</image:loc></image:image></url>
-<url><loc>https://lexique.gentica.fr/automatisation/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-automatisation-1-960.webp</image:loc></image:image></url>
-<url><loc>https://lexique.gentica.fr/crm/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-crm-1-960.webp</image:loc></image:image></url>
-<url><loc>https://lexique.gentica.fr/hallucination/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-hallucination-1-960.webp</image:loc></image:image></url>
-<url><loc>https://lexique.gentica.fr/integration/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-integration-1-960.webp</image:loc></image:image></url>
-<url><loc>https://lexique.gentica.fr/llm/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-llm-1-960.webp</image:loc></image:image></url>
-<url><loc>https://lexique.gentica.fr/mcp/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-mcp-1-960.webp</image:loc></image:image></url>
-<url><loc>https://lexique.gentica.fr/n8n/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-n8n-1-960.webp</image:loc></image:image></url>
-<url><loc>https://lexique.gentica.fr/no-code/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-no-code-1-960.webp</image:loc></image:image></url>
-<url><loc>https://lexique.gentica.fr/ocr/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-ocr-1-960.webp</image:loc></image:image></url>
-<url><loc>https://lexique.gentica.fr/plateforme-agreee/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-plateforme-agreee-1-960.webp</image:loc></image:image></url>
-<url><loc>https://lexique.gentica.fr/prompt/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-prompt-1-960.webp</image:loc></image:image></url>
-<url><loc>https://lexique.gentica.fr/rag/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-rag-1-960.webp</image:loc></image:image></url>
-<url><loc>https://lexique.gentica.fr/token/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-token-1-960.webp</image:loc></image:image></url>
-<url><loc>https://lexique.gentica.fr/webhook/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-webhook-1-960.webp</image:loc></image:image></url>
-<url><loc>https://lexique.gentica.fr/workflow/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-workflow-1-960.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/agent-ia/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-agent-ia-nuit-2048.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/api/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-api-nuit-2048.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/automatisation/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-automatisation-nuit-2048.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/chatbot/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-chatbot-nuit-2048.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/crm/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-crm-nuit-2048.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/declencheur/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-declencheur-nuit-2048.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/hallucination/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-hallucination-nuit-2048.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/ia-generative/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-ia-generative-nuit-2048.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/integration/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-integration-nuit-2048.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/llm/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-llm-nuit-2048.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/mcp/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-mcp-nuit-2048.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/n8n/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-n8n-nuit-2048.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/no-code/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-no-code-nuit-2048.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/ocr/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-ocr-nuit-2048.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/plateforme-agreee/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-plateforme-agreee-nuit-2048.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/prompt/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-prompt-nuit-2048.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/rag/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-rag-nuit-2048.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/rpa/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-rpa-nuit-2048.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/shadow-ia/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-shadow-ia-nuit-2048.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/token/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-token-nuit-2048.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/webhook/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-webhook-nuit-2048.webp</image:loc></image:image></url>
+<url><loc>https://lexique.gentica.fr/workflow/</loc><lastmod>2026-12-23</lastmod><image:image><image:loc>https://lexique.gentica.fr/img/lexique-workflow-nuit-2048.webp</image:loc></image:image></url>
 
 </urlset>
